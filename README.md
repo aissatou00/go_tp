@@ -9,7 +9,7 @@ Ce projet permet de créer automatiquement des PDFs "Wanted" avec le **nom du pi
 
 ##  Initialisation du projet et dépendances Go
 
-#Cloner le projet depuis GitHub :
+# Cloner le projet depuis GitHub :
 ```bash
 git clone https://github.com/aissatou00/go_tp.git
 cd go_tp
